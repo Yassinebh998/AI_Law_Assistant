@@ -1,0 +1,95 @@
+{"id": "s001f", "lang": "fr", "q": "Qu'est-ce qu'un contrat de location exactement ?", "gold": ["COC-727"], "synthetic": true}
+{"id": "s002f", "lang": "fr", "q": "À quel moment précis un contrat de location devient-il valable entre nous ?", "gold": ["COC-728"], "synthetic": true}
+{"id": "s003f", "lang": "fr", "q": "Suis-je obligé de faire un contrat écrit si je loue un logement pour plus d'un an ?", "gold": ["COC-729"], "synthetic": true}
+{"id": "s004f", "lang": "fr", "q": "Est-ce que j'ai le direito de sous-louer un appartement si j'y habite seulement avec un droit d'usage ou de gage ?", "gold": ["COC-730"], "synthetic": true}
+{"id": "s005a", "lang": "ar", "q": "هل يحق لي إعادة إيجار شقة إذا كنت أملك عليها فقط حق الاستفادة أو الرهن؟", "gold": ["COC-730"], "synthetic": true}
+{"id": "s006f", "lang": "fr", "q": "Est-ce qu'il y a des personnes qui n'ont pas le droit de louer certains biens en raison de la loi ?", "gold": ["COC-731"], "synthetic": true}
+{"id": "s007f", "lang": "fr", "q": "Peut-on louer des objets qui se consomment ou disparaissent dès qu'on les utilise ?", "gold": ["COC-732"], "synthetic": true}
+{"id": "s008f", "lang": "fr", "q": "Quelles sont les règles sur l'objet de la vente qui s'appliquent aussi aux locations ?", "gold": ["COC-733"], "synthetic": true}
+{"id": "s009f", "lang": "fr", "q": "Sous quelles formes le loyer peut-il être payé au propriétaire ?", "gold": ["COC-734"], "synthetic": true}
+{"id": "s010a", "lang": "ar", "q": "ما هي الأشكال التي يمكن دفع الإيجار بها للمالك؟", "gold": ["COC-734"], "synthetic": true}
+{"id": "s011f", "lang": "fr", "q": "Comment fixe-t-on le loyer si nous avons oublié de nous mettre d'accord sur le montant ?", "gold": ["COC-736"], "synthetic": true}
+{"id": "s012f", "lang": "fr", "q": "Est-ce que la location des biens 'habous' suit les mêmes règles que les autres biens ?", "gold": ["COC-737"], "synthetic": true}
+{"id": "s013f", "lang": "fr", "q": "Quelles règles s'appliquent lorsqu'on loue une mine ou une carrières ?", "gold": ["COC-738"], "synthetic": true}
+{"id": "s014f", "lang": "fr", "q": "Quelles sont les deux obligations principales du propriétaire envers le locataire ?", "gold": ["COC-739"], "synthetic": true}
+{"id": "s015a", "lang": "ar", "q": "ما هما الالتزامان الأساسيان للمالك تجاه المستأجر؟", "gold": ["COC-739"], "synthetic": true}
+{"id": "s016f", "lang": "fr", "q": "Est-ce que la remise du bien au locataire suit les mêmes règles que la livraison d'un bien vendu ?", "gold": ["COC-740"], "synthetic": true}
+{"id": "s017f", "lang": "fr", "q": "Qui doit payer les frais de livraison du logement et les frais pour le récupérer et en prendre possession ?", "gold": ["COC-741"], "synthetic": true}
+{"id": "s018f", "lang": "fr", "q": "Que peut faire le locataire si le propriétaire refuse d'effectuer les réparations nécessaires sur le bien ?", "gold": ["COC-742"], "synthetic": true}
+{"id": "s019f", "lang": "fr", "q": "Qui doit financer les travaux de peinture des chambres, le changement du papier peint et la réfection de la terrasse ?", "gold": ["COC-743"], "synthetic": true}
+{"id": "s020a", "lang": "ar", "q": "على من تقع مصاريف طلاء الغرف وتجديد الدهان وتصليح الأسطح في المنزل المؤجر؟", "gold": ["COC-743"], "synthetic": true}
+{"id": "s021f", "lang": "fr", "q": "Le locataire doit-il payer les réparations d'entretien si les dégradations sont dues à la vétusté ou à un défaut de construction ?", "gold": ["COC-744"], "synthetic": true}
+{"id": "s022f", "lang": "fr", "q": "Qui doit prendre en charge le nettoyage des fosses septiques, des puits et des tuyaux d'évacuation d'eau ?", "gold": ["COC-745"], "synthetic": true}
+{"id": "s023f", "lang": "fr", "q": "Qui doit payer les impôts et les taxes du bien loué si rien n'est précisé dans le contrat ?", "gold": ["COC-746"], "synthetic": true}
+{"id": "s024f", "lang": "fr", "q": "Le propriétaire doit-il me garantir l'usage paisible du bien et l'absence de défauts même si ce n'est pas mentionné dans le contrat ?", "gold": ["COC-747"], "synthetic": true}
+{"id": "s025a", "lang": "ar", "q": "هل يجب على صاحب المحل أن يضمن للمكتري التمتع بالعين المؤجرة وسلامتها من العيوب حتى لو لم يكتب ذلك في العقد؟", "gold": ["COC-747"], "synthetic": true}
+{"id": "s026f", "lang": "fr", "q": "Le propriétaire est-il responsable si d'autres locataires de l'immeuble me causent des troubles dans mon logement ?", "gold": ["COC-748"], "synthetic": true}
+{"id": "s027f", "lang": "fr", "q": "Que peut faire le locataire si le propriétaire réalise des travaux urgents qui l'empêchent d'utiliser le logement pendant plus de trois jours ?", "gold": ["COC-749"], "synthetic": true}
+{"id": "s028f", "lang": "fr", "q": "Le propriétaire doit-il me défendre si une autre personne affirme être le vrai propriétaire du logement et cherche à me faire sortir ?", "gold": ["COC-750"], "synthetic": true}
+{"id": "s029f", "lang": "fr", "q": "Quelles sont les solutions pour le locataire si le propriétaire le dérange dans son logement ou si un tiers revendique le bien ?", "gold": ["COC-751"], "synthetic": true}
+{"id": "s030a", "lang": "ar", "q": "ما هي الخيارات المتاحة للمكتري إذا تسبب المالك في إزعاجه أو إذا ادعى شخص آخر ملكية المحل؟", "gold": ["COC-751"], "synthetic": true}
+{"id": "s031f", "lang": "fr", "q": "Que dois-je faire si on m'attaque en justice pour me forcer à quitter le logement loué ou pour m'imposer un droit de passage ?", "gold": ["COC-752"], "synthetic": true}
+{"id": "s032f", "lang": "fr", "q": "Le propriétaire est-il responsable si des voisins ou des inconnus viennent me perturber sans réclamer aucun droit sur le logement ?", "gold": ["COC-753"], "synthetic": true}
+{"id": "s033f", "lang": "fr", "q": "Puis-je refuser de payer la totalité du loyer si des perturbations m'empêchent complètement de profiter du logement ?", "gold": ["COC-754"], "synthetic": true}
+{"id": "s034f", "lang": "fr", "q": "Que se passe-t-il si l'État prend mon logement loué pour cause d'utilité publique ou par décision administrative ?", "gold": ["COC-755"], "synthetic": true}
+{"id": "s035a", "lang": "ar", "q": "ما العمل إذا قامت الدولة بانتزاع العقار المستأجر للمنفعة العامة أو بأمر إداري؟", "gold": ["COC-755"], "synthetic": true}
+{"id": "s036f", "lang": "fr", "q": "Puis-je demander à annuler le contrat ou à payer moins cher si des travaux faits par l'administration gâchent ma location ?", "gold": ["COC-756"], "synthetic": true}
+{"id": "s037f", "lang": "fr", "q": "Jusqu'à quel moment puis-je porter plainte contre mon propriétaire suite aux problèmes de jouissance du logement ?", "gold": ["COC-757"], "synthetic": true}
+{"id": "s038f", "lang": "fr", "q": "Que doit faire le propriétaire si le logement présente des défauts graves qui empêchent d'en profiter normalement ?", "gold": ["COC-758"], "synthetic": true}
+{"id": "s039f", "lang": "fr", "q": "Quels sont mes droits si le logement loué a des défauts cachés importants ?", "gold": ["COC-759"], "synthetic": true}
+{"id": "s040a", "lang": "ar", "q": "ما هي حقوقي إذا كان المسكن المكترى يحتوي على عيوب خفية ومؤثرة؟", "gold": ["COC-759"], "synthetic": true}
+{"id": "s041f", "lang": "fr", "q": "Est-ce que le propriétaire est responsable des défauts du logement qu'on pouvait voir facilement dès le départ ?", "gold": ["COC-760"], "synthetic": true}
+{"id": "s042f", "lang": "fr", "q": "Puis-je quitter le logement si je connaissais les défauts au début, mais qu'ils menacent gravement ma santé ?", "gold": ["COC-761"], "synthetic": true}
+{"id": "s043f", "lang": "fr", "q": "Que se passe-t-il avec le contrat de location si la maison est détruite par un événement indépendant de notre volonté ?", "gold": ["COC-763"], "synthetic": true}
+{"id": "s044f", "lang": "fr", "q": "Ai-je le droit de payer moins de loyer si une partie seulement de la maison a été détruite ou abîmée ?", "gold": ["COC-764"], "synthetic": true}
+{"id": "s045a", "lang": "ar", "q": "هل يحق لي دفع أفل إذا تضرر جزء فقط من المنزل المكترى وليس كله؟", "gold": ["COC-764"], "synthetic": true}
+{"id": "s046f", "lang": "fr", "q": "Que se passe-t-il si la qualité promise sur le logement disparaît sans que ni le propriétaire ni moi n'y soyons pour rien?", "gold": ["COC-765"], "synthetic": true}
+{"id": "s047f", "lang": "fr", "q": "Jusqu'à quand est-ce que je peux porter plainte contre le propriétaire pour des problèmes liés aux défauts du logement ?", "gold": ["COC-766"], "synthetic": true}
+{"id": "s048f", "lang": "fr", "q": "Quelles sont mes deux obligations principales en tant que locataire ?", "gold": ["COC-767"], "synthetic": true}
+{"id": "s049f", "lang": "fr", "q": "À quel moment exact dois-je payer mon loyer si le contrat ne précise rien ?", "gold": ["COC-768"], "synthetic": true}
+{"id": "s050a", "lang": "ar", "q": "في أي وقت بالتحديد يجب علي دفع الإيجار إذا لم يحدد العقد ذلك؟", "gold": ["COC-768"], "synthetic": true}
+{"id": "s051f", "lang": "fr", "q": "Est-ce qu'un reçu de loyer payé d'avance pour plus d'un an protège contre les autres personnes si le logement est vendu ?", "gold": ["COC-769"], "synthetic": true}
+{"id": "s052f", "lang": "fr", "q": "Où est-ce que je dois aller pour payer le loyer de mon appartement ?", "gold": ["COC-770"], "synthetic": true}
+{"id": "s053f", "lang": "fr", "q": "Suis-je obligé de payer mon loyer complet si je n'ai pas pu habiter le logement à cause de raisons personnelles, alors que le propriétaire m'en avait laissé l'accès ?", "gold": ["COC-771"], "synthetic": true}
+{"id": "s054f", "lang": "fr", "q": "Est-ce que j'ai le droit de sous-louer mon appartement ou de céder mon contrat à quelqu'un d'autre ?", "gold": ["COC-772"], "synthetic": true}
+{"id": "s055a", "lang": "ar", "q": "هل يحق لي إعادة إيجار شقتي أو التنازل عن عقد الإيجار لشخص آخر؟", "gold": ["COC-772"], "synthetic": true}
+{"id": "s056f", "lang": "fr", "q": "Est-ce que la personne à qui je sous-loue le logement peut l'utiliser pour une activité différente de celle prévue dans mon contrat ?", "gold": ["COC-773"], "synthetic": true}
+{"id": "s057f", "lang": "fr", "q": "Est-ce que je reste responsable envers le propriétaire si la personne à qui j'ai sous-loué le logement ne respecte pas les règles ?", "gold": ["COC-774"], "synthetic": true}
+{"id": "s058f", "lang": "fr", "q": "Est-ce que je dois payer mon loyer directement au propriétaire si c'est lui qui me le demande, et puis-je opposer des paiements faits en avance ?", "gold": ["COC-775"], "synthetic": true}
+{"id": "s059f", "lang": "fr", "q": "Est-ce que le propriétaire peut m'attaquer directement en justice en tant que sous-locataire pour récupérer le logement à la fin du contrat ?", "gold": ["COC-776"], "synthetic": true}
+{"id": "s060a", "lang": "ar", "q": "هل يمكن للمالك مقاضاتي مباشرة بصفتي مستأجراً من الباطن لإعادة العقار عند انتهاء المدة؟", "gold": ["COC-776"], "synthetic": true}
+{"id": "s061f", "lang": "fr", "q": "Si je cède mon contrat de location à quelqu'un d'autre, est-ce qu'il prend ma place avec tous les droits et les devoirs ?", "gold": ["COC-777"], "synthetic": true}
+{"id": "s062f", "lang": "fr", "q": "Qu'est-ce que je dois faire en tant que locataire si je découvre un gros problème ou des dégâts urgents dans le logement que le propriétaire doit régler ?", "gold": ["COC-778"], "synthetic": true}
+{"id": "s063f", "lang": "fr", "q": "Que se passe-t-il si je ne rends pas le logement à la date de fin du contrat et que je reste un peu plus longtemps ?", "gold": ["COC-779"], "synthetic": true}
+{"id": "s064f", "lang": "fr", "q": "Comment dois-je rendre le logement au propriétaire à la fin si nous avions fait un état des lieux au début ?", "gold": ["COC-780"], "synthetic": true}
+{"id": "s065a", "lang": "ar", "q": "كيف يجب علي تسليم المسكن للمالك في النهاية إذا قمنا بعمل محضر معاينة للحالة في البداية؟", "gold": ["COC-780"], "synthetic": true}
+{"id": "s066f", "lang": "fr", "q": "On n'a pas fait d'état des lieux en entrant, est-ce qu'on va supposer que j'ai pris l'appartement en bon état ?", "gold": ["COC-781"], "synthetic": true}
+{"id": "s067f", "lang": "fr", "q": "Suis-je responsable si le logement est abîmé à cause de moi ou de clients que j'ai reçus dans mon commerce ?", "gold": ["COC-782"], "synthetic": true}
+{"id": "s068f", "lang": "fr", "q": "Suis-je responsable si le logement s'abîme tout seul avec le temps ou à cause d'une usure normale ?", "gold": ["COC-783"], "synthetic": true}
+{"id": "s069f", "lang": "fr", "q": "Où dois-je rendre les clés à la fin de la location et qui paie les frais pour cela ?", "gold": ["COC-784"], "synthetic": true}
+{"id": "s070a", "lang": "ar", "q": "أين يجب عليّ إرجاع المفاتيح عندสิ้น فترة الإيجار ومن يتحمل تكاليف ذلك؟", "gold": ["COC-784"], "synthetic": true}
+{"id": "s071f", "lang": "fr", "q": "Est-ce que j'ai le droit de refuser de rendre le logement au propriétaire tant qu'il ne m'a pas remboursé de l'argent ?", "gold": ["COC-785"], "synthetic": true}
+{"id": "s072f", "lang": "fr", "q": "Quelles sont les réparations et les dépenses que le propriétaire est obligé de me rembourser quand je quitte le logement ?", "gold": ["COC-786"], "synthetic": true}
+{"id": "s073f", "lang": "fr", "q": "Si j'ai l'accord écrit du propriétaire pour faire des travaux d'amélioration, est-il obligé de me rembourser l'argent dépensé ?", "gold": ["COC-787"], "synthetic": true}
+{"id": "s074f", "lang": "fr", "q": "Est-ce que le propriétaire peut garder mes meubles dans le logement s'il me manque de l'argent pour le loyer ?", "gold": ["COC-788"], "synthetic": true}
+{"id": "s075a", "lang": "ar", "q": "هل يمكن للمالك الاحتفاظ بأثاثي داخل المنزل إذا لم أتمكن من دفع الإيجار؟", "gold": ["COC-788"], "synthetic": true}
+{"id": "s076f", "lang": "fr", "q": "Est-ce que le propriétaire peut garder les affaires d'un sous-locataire si celui-ci a déjà payé son loyer d'avance au locataire principal ?", "gold": ["COC-789"], "synthetic": true}
+{"id": "s077f", "lang": "fr", "q": "Quel est le délai limite pour qu'un propriétaire puisse intenter une action en justice contre son ancien locataire après avoir récupéré les clés ?", "gold": ["COC-790"], "synthetic": true}
+{"id": "s078f", "lang": "fr", "q": "Est-ce qu'on est obligé d'envoyer un avertissement ou un congé pour sortir du logement quand la date de fin du contrat est arrivée ?", "gold": ["COC-791"], "synthetic": true}
+{"id": "s079f", "lang": "fr", "q": "Si le contrat de location ne mentionne aucune durée, comment sait-on quand il se termine ?", "gold": ["COC-792"], "synthetic": true}
+{"id": "s080a", "lang": "ar", "q": "إذا كان عقد الإيجار لا يذكر أي مدة، فكيف نعرف متى ينتهي؟", "gold": ["COC-792"], "synthetic": true}
+{"id": "s081f", "lang": "fr", "q": "Que se passe-t-il si je continue à habiter dans le logement après la fin de mon contrat sans signer de nouveau papier ?", "gold": ["COC-793"], "synthetic": true}
+{"id": "s082f", "lang": "fr", "q": "Est-ce que le contrat se renouvelle automatiquement si l'un de nous a déjà prévenu l'autre qu'il veut arrêter ?", "gold": ["COC-794"], "synthetic": true}
+{"id": "s083f", "lang": "fr", "q": "Si mon contrat se renouvelle automatiquement, est-ce que les personnes qui se sont portées garantes pour moi au début restent engagées ?", "gold": ["COC-795"], "synthetic": true}
+{"id": "s084f", "lang": "fr", "q": "Dans quels cas précis le propriétaire peut-il m'expulser et annuler le contrat avant la fin ?", "gold": ["COC-796"], "synthetic": true}
+{"id": "s085a", "lang": "ar", "q": "في أي حالات محددة يمكن للمالك طردي وإلغاء العقد قبل نهايته؟", "gold": ["COC-796"], "synthetic": true}
+{"id": "s086f", "lang": "fr", "q": "Est-ce que le propriétaire peut annuler mon contrat sous prétexte qu'il veut habiter la maison lui-même ?", "gold": ["COC-797"], "synthetic": true}
+{"id": "s087f", "lang": "fr", "q": "Que devient mon contrat de location si le propriétaire vend la maison à quelqu'un d'autre ?", "gold": ["COC-798"], "synthetic": true}
+{"id": "s088f", "lang": "fr", "q": "Si je n'ai pas de contrat écrit avec une date certaine, est-ce que le nouveau propriétaire peut me mettre dehors ?", "gold": ["COC-799"], "synthetic": true}
+{"id": "s089f", "lang": "fr", "q": "Si le nouveau propriétaire refuse de respecter les engagements du bail, contre qui puis-je me retourner pour obtenir des dédommagements ?", "gold": ["COC-800"], "synthetic": true}
+{"id": "s090a", "lang": "ar", "q": "إذا رفض المالك الجديد احترام التزامات عقد الإيجار، فمن يمكنني مقاضاته للحصول على تعويضات؟", "gold": ["COC-800"], "synthetic": true}
+{"id": "s091f", "lang": "fr", "q": "Si la personne qui me loue le bien perd son droit ou se fait expulser, que devient mon contrat de location ?", "gold": ["COC-801"], "synthetic": true}
+{"id": "s092f", "lang": "fr", "q": "Si je fais faillite en tant que locataire, est-ce que le propriétaire peut annuler mon contrat de location ?", "gold": ["COC-802"], "synthetic": true}
+{"id": "s093f", "lang": "fr", "q": "Est-ce que le contrat de location s'arrête si le propriétaire ou le locataire décède ?", "gold": ["COC-803"], "synthetic": true}
+{"id": "s094f", "lang": "fr", "q": "Si le contrat de location principal est annulé, est-ce que cela annule aussi les sous-locations ?", "gold": ["COC-804"], "synthetic": true}
+{"id": "s095a", "lang": "ar", "q": "إذا تم فسخ عقد الإيجار الرئيسي، فهل يفسخ ذلك أيضا عقود الكراء الفرعي؟", "gold": ["COC-804"], "synthetic": true}

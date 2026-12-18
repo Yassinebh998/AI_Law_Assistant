@@ -1,0 +1,26 @@
+{"id": "q01", "lang": "fr", "q": "Qu'est-ce qu'un contrat de louage de choses ?", "gold": ["COC-727"]}
+{"id": "q02", "lang": "fr", "q": "Le locataire peut-il sous-louer l'appartement ?", "gold": ["COC-772", "COC-773"]}
+{"id": "q03", "lang": "fr", "q": "Le locataire peut-il céder son bail à un tiers ?", "gold": ["COC-772", "COC-773"]}
+{"id": "q04", "lang": "fr", "q": "Quelles sont les obligations du bailleur ?", "gold": ["COC-739", "COC-742"]}
+{"id": "q05", "lang": "fr", "q": "Le bailleur peut-il faire des réparations malgré l'opposition du locataire ?", "gold": ["COC-749"]}
+{"id": "q06", "lang": "fr", "q": "Quelles réparations incombent au locataire ?", "gold": ["COC-743"]}
+{"id": "q07", "lang": "fr", "q": "Le bailleur peut-il agir directement contre le sous-locataire ?", "gold": ["COC-776"]}
+{"id": "q08", "lang": "fr", "q": "Que se passe-t-il si le bailleur vend l'immeuble loué ?", "gold": ["COC-798", "COC-799", "COC-800"]}
+{"id": "q09", "lang": "fr", "q": "Comment et quand le loyer doit-il être payé ?", "gold": ["COC-768"]}
+{"id": "q10", "lang": "fr", "q": "Le locataire peut-il quitter le logement avant la fin du bail ?", "gold": []}
+{"id": "q11", "lang": "fr", "q": "Comment mettre fin à un bail sans durée déterminée ?", "gold": ["COC-792", "COC-793"]}
+{"id": "q12", "lang": "fr", "q": "Que se passe-t-il si la chose louée est détruite ?", "gold": ["COC-763"]}
+{"id": "q13", "lang": "fr", "q": "Le bailleur peut-il augmenter le loyer en cours de bail ?", "gold": []}
+{"id": "q14", "lang": "fr", "q": "Le locataire peut-il obtenir une réduction du loyer si la chose louée a un défaut ?", "gold": ["COC-758"]}
+{"id": "q15", "lang": "fr", "q": "Dans quels cas le locataire peut-il être expulsé ?", "gold": ["COC-796", "COC-797"]}
+{"id": "q16", "lang": "fr", "q": "Le bail est-il renouvelé tacitement après son expiration ?", "gold": ["COC-793", "COC-794"]}
+{"id": "q17", "lang": "fr", "q": "Le locataire est-il responsable en cas d'incendie de la chose louée ?", "gold": []}
+{"id": "q18", "lang": "fr", "q": "Le décès du locataire met-il fin au bail ?", "gold": ["COC-803"]}
+{"id": "q19", "lang": "ar", "q": "هل يحق للمكتري أن يكري العقار من الباطن؟", "gold": ["COC-772", "COC-773"]}
+{"id": "q20", "lang": "ar", "q": "ما هي التزامات المكري تجاه المكتري؟", "gold": ["COC-739", "COC-742"]}
+{"id": "q21", "lang": "ar", "q": "من يتحمل مصاريف الإصلاحات الصغيرة في العقار المكترى؟", "gold": ["COC-743"]}
+{"id": "q22", "lang": "ar", "q": "متى يمكن للمكري إخراج المكتري من العقار؟", "gold": ["COC-796", "COC-797"]}
+{"id": "q23", "lang": "fr", "q": "Quelle est la capitale de la France ?", "gold": [], "answerable": false}
+{"id": "q24", "lang": "fr", "q": "Quelle est la peine prévue pour un vol ?", "gold": [], "answerable": false}
+{"id": "q25", "lang": "fr", "q": "Comment divorcer en Tunisie ?", "gold": [], "answerable": false}
+{"id": "q26", "lang": "fr", "q": "Quel est le salaire minimum en Tunisie ?", "gold": [], "answerable": false}
